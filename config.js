@@ -104,7 +104,6 @@ window.VIGO = {
 
   /* ============ 客户案例（客户见证视频 + 实拍） ============ */
   clients: [
-    { name: "Senegal Client Trust Story", place: "Senegal",       img: "assets/img/clients/client-senegal.webp", quote: "Prefab building testimonial — real trust, delivered across continents." },
     { name: "Dammam Möbius Strip Landmark", place: "Saudi Arabia", img: "assets/img/clients/client-dammam.jpg",  quote: "22m Möbius strip landmark sculpture — engineering & fabrication." },
     { name: "Kuwait Project Interview",   place: "Kuwait",        img: "assets/img/clients/client-kuwait.jpg",  quote: "Real feedback from a long-term one-stop building solutions client." },
     { name: "Russia Client Interview",    place: "Russia",        img: "assets/img/clients/client-russia.jpg",  quote: "10+ years of trusted partnership — client voices." }
