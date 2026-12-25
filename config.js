@@ -126,7 +126,6 @@ window.VIGO = {
   testimonials: [
     { text: "VIGOHOME handled our entire villa package — tiles, doors, cabinetry and stone — in three consolidated containers. One supplier, zero coordination headaches.", who: "Villa Developer", where: "USA" },
     { text: "Ten years of trust. They pre-select samples from our drawings before we even land in Foshan. That saves us a full week every trip.", who: "Import Partner", where: "Russia" },
-    { text: "From the Dammam landmark sculpture to full fit-outs, their engineering team delivers on time and on spec.", who: "Project Owner", where: "Saudi Arabia" },
-    { text: "The Canton Fair live walks and WhatsApp support made it easy to shortlist suppliers remotely before our visit.", who: "Procurement Lead", where: "Senegal" }
+    { text: "From the Dammam landmark sculpture to full fit-outs, their engineering team delivers on time and on spec.", who: "Project Owner", where: "Saudi Arabia" }
   ]
 };
