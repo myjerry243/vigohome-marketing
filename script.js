@@ -123,8 +123,7 @@ function renderProjects() {
         '<span class="project-img"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy">' +
         '<span class="project-type">' + esc(p.type) + '</span></span>' +
         '<span class="project-body"><h3>' + esc(p.name) + '</h3>' +
-        '<p>' + esc(p.desc) + '</p>' +
-        '<span class="link">Get a quote ' + icon('arrow-right') + '</span></span>' +
+        '<p>' + esc(p.desc) + '</p></span>' +
       '</a>';
     }).join('');
   });
