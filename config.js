@@ -16,8 +16,8 @@ window.VIGO = {
   contact: {
     email: "qucuiling@vigohomegroup.com",
     phones: ["+86 18138500994"],
-    whatsappNumber: "8618098163459",
-    whatsappDisplay: "+86 180 9816 3459",
+    whatsappNumber: "8618138500994",
+    whatsappDisplay: "+86 18138500994",
     hours: "Mon–Sun 9:00–18:00 (China Time, GMT+8)",
     hq: "Jihua 4th Road, Shiwan, Chancheng District, Foshan, Guangdong, China.",
     showroom: "No. 108, Block C, Building 11, Yimeijia Sanitary Ware World, Foshan, China.",
