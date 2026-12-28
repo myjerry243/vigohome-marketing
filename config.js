@@ -37,7 +37,7 @@ window.VIGO = {
     { name: "Instagram", handle: "@vigohomegroup",     url: "https://www.instagram.com/vigohomegroup",     icon: "instagram", verified: true,  note: "Project & product photography" },
     { name: "Facebook",  handle: "VIGOHOME",           url: "https://www.facebook.com/profile.php?id=61598002468059&mibextid=wwXIfr",  icon: "facebook",  verified: true,  note: "Company news & live streams" },
     { name: "YouTube",   handle: "@vigohome",          url: "https://www.youtube.com/@vigohome",           icon: "youtube",   verified: false, note: "21 engineering documentaries" },
-    { name: "TikTok",    handle: "@vigohomegroup",     url: "https://www.tiktok.com/@vigohomegroup",       icon: "tiktok",    verified: false, note: "Short-form project reels" },
+    { name: "TikTok",    handle: "@vigohome.hotel.tur",     url: "https://www.tiktok.com/@vigohome.hotel.tur",       icon: "tiktok",    verified: false, note: "Short-form project reels" },
     { name: "LinkedIn",  handle: "VIGOHOME",           url: "https://www.linkedin.com/company/vigohome",   icon: "linkedin",  verified: false, note: "B2B sourcing & partnerships" },
     { name: "X / Twitter", handle: "@vigohomegroup",   url: "https://x.com/vigohomegroup",                 icon: "twitter",   verified: false, note: "Industry updates" },
     { name: "Pinterest", handle: "@vigohomegroup",     url: "https://www.pinterest.com/vigohomegroup",     icon: "pinterest", verified: false, note: "Inspiration & showroom galleries" }
@@ -48,7 +48,7 @@ window.VIGO = {
     { name: "YouTube Live",  icon: "youtube",   url: "https://www.youtube.com/@vigohome/streams",         desc: "Showroom tours · Canton Fair · factory process",  tag: "Global buyers" },
     { name: "Facebook Live", icon: "facebook",  url: "https://www.facebook.com/profile.php?id=61598002468059&mibextid=wwXIfr",         desc: "Factory behind-the-scenes · shipping & visits",     tag: "Real-time" },
     { name: "Instagram Live", icon: "instagram", url: "https://www.instagram.com/vigohomegroup",           desc: "Product spotlights · designer Q&A · reveals",       tag: "Frequent" },
-    { name: "TikTok Live",   icon: "tiktok",    url: "https://www.tiktok.com/@vigohomegroup",              desc: "Project reveals · live short-form Q&A",             tag: "Short-form" }
+    { name: "TikTok Live",   icon: "tiktok",    url: "https://www.tiktok.com/@vigohome.hotel.tur",              desc: "Project reveals · live short-form Q&A",             tag: "Short-form" }
   ],
 
   /* ============ 24 大品类（真实分类 + 官网实拍图） ============ */
