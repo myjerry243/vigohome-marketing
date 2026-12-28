@@ -33,7 +33,7 @@ window.VIGO = {
 
   /* 社媒渠道。verified=false 为「待核实」占位，上线前替换为真实主页。 */
   social: [
-    { name: "WhatsApp",  handle: "+86 180 9816 3459", url: "https://wa.me/8618098163459",                 icon: "whatsapp",  verified: true,  note: "Fastest response · support online" },
+    { name: "WhatsApp",  handle: "+86 18138500994", url: "https://wa.me/8618138500994",                 icon: "whatsapp",  verified: true,  note: "Fastest response · support online" },
     { name: "Instagram", handle: "@vigohomegroup",     url: "https://www.instagram.com/vigohomegroup",     icon: "instagram", verified: true,  note: "Project & product photography" },
     { name: "Facebook",  handle: "VIGOHOME",           url: "https://www.facebook.com/share/19xJPKcM5B/",  icon: "facebook",  verified: true,  note: "Company news & live streams" },
     { name: "YouTube",   handle: "@vigohome",          url: "https://www.youtube.com/@vigohome",           icon: "youtube",   verified: false, note: "21 engineering documentaries" },
