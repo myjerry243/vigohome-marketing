@@ -14,8 +14,8 @@ window.VIGO = {
   },
 
   contact: {
-    email: "chenhuifang@vigohomegroup.com",
-    phones: ["+86 757 86163988", "+86 757 86180899"],
+    email: "qucuiling@vigohomegroup.com",
+    phones: ["+86 18138500994"],
     whatsappNumber: "8618098163459",
     whatsappDisplay: "+86 180 9816 3459",
     hours: "Mon–Sun 9:00–18:00 (China Time, GMT+8)",
