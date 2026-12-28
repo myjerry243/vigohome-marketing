@@ -35,7 +35,7 @@ window.VIGO = {
   social: [
     { name: "WhatsApp",  handle: "+86 18138500994", url: "https://wa.me/8618138500994",                 icon: "whatsapp",  verified: true,  note: "Fastest response · support online" },
     { name: "Instagram", handle: "@vigohomegroup",     url: "https://www.instagram.com/vigohomegroup",     icon: "instagram", verified: true,  note: "Project & product photography" },
-    { name: "Facebook",  handle: "VIGOHOME",           url: "https://www.facebook.com/share/19xJPKcM5B/",  icon: "facebook",  verified: true,  note: "Company news & live streams" },
+    { name: "Facebook",  handle: "VIGOHOME",           url: "https://www.facebook.com/profile.php?id=61598002468059&mibextid=wwXIfr",  icon: "facebook",  verified: true,  note: "Company news & live streams" },
     { name: "YouTube",   handle: "@vigohome",          url: "https://www.youtube.com/@vigohome",           icon: "youtube",   verified: false, note: "21 engineering documentaries" },
     { name: "TikTok",    handle: "@vigohomegroup",     url: "https://www.tiktok.com/@vigohomegroup",       icon: "tiktok",    verified: false, note: "Short-form project reels" },
     { name: "LinkedIn",  handle: "VIGOHOME",           url: "https://www.linkedin.com/company/vigohome",   icon: "linkedin",  verified: false, note: "B2B sourcing & partnerships" },
@@ -46,7 +46,7 @@ window.VIGO = {
   /* 网络直播入口 */
   live: [
     { name: "YouTube Live",  icon: "youtube",   url: "https://www.youtube.com/@vigohome/streams",         desc: "Showroom tours · Canton Fair · factory process",  tag: "Global buyers" },
-    { name: "Facebook Live", icon: "facebook",  url: "https://www.facebook.com/share/19xJPKcM5B/",         desc: "Factory behind-the-scenes · shipping & visits",     tag: "Real-time" },
+    { name: "Facebook Live", icon: "facebook",  url: "https://www.facebook.com/profile.php?id=61598002468059&mibextid=wwXIfr",         desc: "Factory behind-the-scenes · shipping & visits",     tag: "Real-time" },
     { name: "Instagram Live", icon: "instagram", url: "https://www.instagram.com/vigohomegroup",           desc: "Product spotlights · designer Q&A · reveals",       tag: "Frequent" },
     { name: "TikTok Live",   icon: "tiktok",    url: "https://www.tiktok.com/@vigohomegroup",              desc: "Project reveals · live short-form Q&A",             tag: "Short-form" }
   ],
